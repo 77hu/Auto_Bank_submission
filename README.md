@@ -386,11 +386,6 @@ CONFIG = {
 │   ├── 📄 csv_progress.txt           # 断点进度文件
 │   ├── 📄 run_log.txt                # 运行日志
 │   └── 📄 run_result.csv             # 结果 CSV (成功/失败)
-├── 📁 screenshots/                   # 调试截图
-│   ├── 01_initial*.png               # 页面初始加载
-│   ├── 02_after_click*.png           # 点击"报名"后
-│   ├── 03_filled*.png                # 表单填写完成
-│   └── 04_after_submit*.png          # 提交后状态
 ├── 📄 chinese_names_42000.csv        # 全量姓名数据 (42000条)
 └── 📘 README.md                      # 本文档
 ```
@@ -481,27 +476,6 @@ CONFIG = {
 | 验证码识别 | Qwen-VL-Max | ~50 tokens | ¥0.0005 | 1000 次 ≈ **¥0.50** |
 
 > 🎉 **生成 42,000 条数据 + 识别 1000 次验证码，总 API 成本 < ¥1.00**
-
----
-
-## 📸 运行截图
-
-<details>
-<summary><b>点击展开运行截图</b></summary>
-
-### 初始页面加载
-![01_initial](screenshots/01_initial.png)
-
-### 点击"我要报名"后过渡
-![02_after_click](screenshots/02_after_click.png)
-
-### 表单填写完成
-![03_filled](screenshots/03_filled.png)
-
-### 提交后状态确认
-![04_after_submit](screenshots/04_after_submit.png)
-
-</details>
 
 ---
 
