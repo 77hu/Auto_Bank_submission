@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+captcha/captcha.png
+logs/run_log.txt
+logs/run_result.csv
+logs/csv_progress.txt
+screenshots/
+.claude/
